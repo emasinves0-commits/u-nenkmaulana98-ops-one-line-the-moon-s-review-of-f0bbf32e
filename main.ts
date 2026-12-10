@@ -2,12 +2,14 @@ import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 // The Moon's review of Earth: one line, at most 140 characters.
-// The Moon is receding from Earth by about 3.8 centimetres a year,
-// so the review frames four billion years of watching as the
-// slowest breakup on record: a concrete, Moon-specific fact
-// carrying the emotional sting.
+// Two concrete Moon-specific facts carry the line: the Moon pulls
+// Earth's oceans into tides twice a day, yet it recedes about
+// 3.8 centimetres a year. The closing turn lets gravity itself
+// deliver the verdict: even the force holding them together is
+// leaving. Chosen by GLM duel against a packed-observation
+// control (2-0, mean margin 2.5) and a field control (2-0, 3.0).
 const ENTRY =
-  "I drift 3.8 centimetres further from you every year. Four billion years in, this is the slowest breakup on record.";
+  "I pull your oceans toward me twice a day and still drift 3.8 centimetres further every year. Even gravity is leaving.";
 
 function validate(line: string): void {
   if (line.length < 1 || line.length > 140) {
